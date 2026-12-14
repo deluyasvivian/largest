@@ -1,0 +1,7 @@
+let a = 15;
+let b = 30;
+let c = 20;
+
+let largest = Math.max(a, b, c);
+
+console.log("Largest number: " + largest);
